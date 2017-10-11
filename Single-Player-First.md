@@ -1,0 +1,1 @@
+It will be a good idea to get a good solid foundation of this if we do a single player mode first. This means given the game a list of words to randomly select, the user will try and guess the word selected by our super advanced machine learning algorithms.
